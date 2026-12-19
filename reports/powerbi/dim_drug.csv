@@ -1,0 +1,9 @@
+drug,label,has_anomaly_and_health
+N02BE,N02BE (paracetamol type),1
+M01AB,M01AB (diclofenac type),0
+M01AE,M01AE (ibuprofen type),0
+N02BA,N02BA (aspirin type),0
+N05B,N05B (anxiolytics),0
+N05C,"N05C (hypnotics, sedatives)",0
+R03,R03 (airway disease drugs),0
+R06,R06 (antihistamines),0
