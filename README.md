@@ -137,3 +137,4 @@ pip install -r requirements.txt
 
 **Yokesh** (MSc Computer Science)
 [GitHub](https://github.com/yokesh-45) | [LinkedIn](https://www.linkedin.com/in/yokesh-s-a3971a293)
+**🔗 Live demo:** [pharma-sales-insights.streamlit.app](https://pharma-sales-insights.streamlit.app)
